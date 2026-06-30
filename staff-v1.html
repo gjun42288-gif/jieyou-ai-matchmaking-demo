@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>长沙解忧社交 · 工作人员端</title>
+  <link rel="stylesheet" href="staff-v1.css">
+</head>
+<body>
+  <div class="staff-app">
+    <aside class="side">
+      <div class="staff-brand"><div class="logo-crop"><img src="assets/jieyou-logo.png" alt="长沙解忧社交"></div><div><b>长沙解忧社交</b><span>STAFF CONSOLE</span></div></div>
+      <nav>
+        <button class="active" data-view="dashboard"><i>⌂</i><span>工作台</span></button>
+        <button data-view="profiles"><i>◇</i><span>资料整理与审核</span><em>12</em></button>
+        <button data-view="events"><i>✦</i><span>活动名单</span></button>
+        <button data-view="matching"><i>♡</i><span>AI 配对中心</span><em>AI</em></button>
+      </nav>
+      <div class="ai-status"><span></span><div><b>AI 助手在线</b><small>仅处理脱敏资料</small></div></div>
+      <a class="user-link" href="app-v3.html">← 返回用户端原型</a>
+    </aside>
+
+    <main>
+      <header class="topbar"><div><small>2026 年 6 月 30 日 · 星期二</small><h1 id="pageTitle">运营工作台</h1></div><div class="operator"><button data-action="search">⌕</button><button data-action="notice">♢<i>5</i></button><span>运营小周<b>管理员</b></span><em>周</em></div></header>
+
+      <section class="view active" data-page="dashboard">
+        <article class="welcome"><div><span>AI OPERATIONS COPILOT</span><h2>早上好，小周</h2><p>AI 已整理昨晚新增资料，发现 4 处信息需要人工确认。</p><button data-open="profiles">去处理审核任务 →</button></div><div class="ai-bubble"><i>AI</i><b>今日建议</b><p>6 月 27 日活动男女比例为 1:0.82，建议优先邀请 3 位已审核女性用户。</p></div></article>
+        <div class="kpis"><article><span>待审核资料</span><b>12</b><small>较昨日 +4</small></article><article><span>本周报名</span><b>86</b><small>男 47 · 女 39</small></article><article><span>AI 待配对</span><b>28</b><small>今晚 20:00 揭晓</small></article><article><span>资料完整率</span><b>91%</b><small>本周提升 6%</small></article></div>
+        <div class="dashboard-grid">
+          <article class="panel tasks"><div class="panel-head"><div><span>TODAY</span><h3>今日待办</h3></div><button data-open="profiles">查看全部</button></div><div class="task-row"><i class="rose">12</i><div><b>审核新增嘉宾资料</b><p>学历、收入、房车凭证需人工确认</p></div><span>高优先级</span></div><div class="task-row"><i class="sage">1</i><div><b>导出森林厨房活动名单</b><p>按性别分表并保留工作人员备注</p></div><span>今天 18:00</span></div><div class="task-row"><i class="blue">28</i><div><b>确认今晚 AI 配对候选池</b><p>AI 给出排序，工作人员最终发布</p></div><span>今天 19:30</span></div></article>
+          <article class="panel ai-map"><div class="panel-head"><div><span>AI FLOW</span><h3>AI 当前在帮你做什么</h3></div></div><div class="flow"><div><i>01</i><span><b>整理资料</b><small>文本转结构化字段</small></span><em>完成 36</em></div><div><i>02</i><span><b>检查异常</b><small>缺失、冲突与风险提示</small></span><em>待确认 4</em></div><div><i>03</i><span><b>辅助配对</b><small>规则筛选 + 匹配排序</small></span><em>运行中</em></div><div><i>04</i><span><b>生成解释</b><small>给出推荐理由供人工复核</small></span><em>今晚发布</em></div></div><p class="human-note">AI 只提供建议，资料审核、名单发布和联系方式交换均由工作人员确认。</p></article>
+        </div>
+      </section>
+
+      <section class="view" data-page="profiles">
+        <div class="page-intro"><div><span>PROFILE COPILOT</span><h2>资料整理与审核</h2><p>把微信报名文本交给 AI 预整理，工作人员只需检查关键字段和凭证。</p></div><button class="primary" data-action="batch-import">＋ 批量导入资料</button></div>
+        <div class="profile-workbench">
+          <article class="panel raw-profile"><div class="panel-head"><div><span>RAW INPUT</span><h3>待整理原始资料</h3></div><em>来自微信报名</em></div><textarea id="rawProfile">微信昵称：Yunyun
+手机号码：186****2506
+性别：女　身高：162　体重：105斤
+星座：金牛　职业：教师
+出生年月：1995.5　现居：岳阳市
+学历：硕士　车辆：1　房产：长沙全款房
+年薪：12万
+兴趣爱好：爬山，游泳，小提琴</textarea><div class="privacy-line">🔒 发送给 AI 前自动移除手机号、证件号等敏感信息</div><button class="ai-button" data-action="organize"><i>AI</i> 智能整理并检查</button></article>
+          <article class="panel structured"><div class="panel-head"><div><span>STRUCTURED PROFILE</span><h3>AI 整理结果</h3></div><em id="aiResultStatus">等待处理</em></div><div class="fields" id="structuredFields"><label>昵称<b>—</b></label><label>性别 / 年龄<b>—</b></label><label>职业 / 地区<b>—</b></label><label>学历<b>—</b></label><label>年薪<b>—</b></label><label>房车情况<b>—</b></label><label class="wide">兴趣标签<b>—</b></label></div><div class="risk-box" id="riskBox"><b>AI 检查提示</b><p>点击“智能整理并检查”后显示缺失项、字段冲突和待核验凭证。</p></div><div class="review-actions"><button data-action="save-draft">保存草稿</button><button class="primary" data-action="approve-profile">人工确认并通过</button></div></article>
+        </div>
+        <article class="panel review-list"><div class="panel-head"><div><span>REVIEW QUEUE</span><h3>待审核队列</h3></div><div class="filters"><button class="active">全部 12</button><button>学历待核验 5</button><button>收入待核验 7</button></div></div><table><thead><tr><th>嘉宾</th><th>基础资料</th><th>AI 检查</th><th>凭证状态</th><th>提交时间</th><th>操作</th></tr></thead><tbody><tr><td><b>Yunyun</b><small>女 · 31 岁</small></td><td>教师 · 岳阳 · 硕士</td><td><span class="tag warn">年薪待确认</span></td><td>3 / 4 已上传</td><td>今天 09:32</td><td><button class="table-action" data-action="review-one">开始审核</button></td></tr><tr><td><b>林同学</b><small>男 · 29 岁</small></td><td>产品经理 · 长沙 · 硕士</td><td><span class="tag ok">无异常</span></td><td>4 / 4 已上传</td><td>昨天 22:18</td><td><button class="table-action" data-action="review-one">开始审核</button></td></tr></tbody></table></article>
+      </section>
+
+      <section class="view" data-page="events">
+        <div class="page-intro"><div><span>ACTIVITY ROSTER</span><h2>活动名单</h2><p>按活动管理报名嘉宾，由系统自动拆分男女名单并检查比例。</p></div><button class="primary" data-action="new-event">＋ 新建活动</button></div>
+        <article class="event-summary"><img src="assets/forest-kitchen.jpg" alt="森林厨房活动"><div><span>2026.06.27 · 星期六</span><h2>“搭伙儿”森林厨房</h2><p>深湾镇小院森林厨房 · 16:00—22:30</p><div><b>已报名 26</b><b>男 14</b><b>女 12</b><b>待审核 3</b></div></div><button data-action="change-event">切换活动⌄</button></article>
+        <div class="roster-tools"><article class="panel ratio"><div class="panel-head"><div><span>GENDER RATIO</span><h3>报名结构</h3></div><em>男 : 女 = 1 : 0.86</em></div><div class="ratio-bar"><i style="width:54%"></i><b style="width:46%"></b></div><div class="legend"><span><i></i>男生 14 人</span><span><i></i>女生 12 人</span></div><p>AI 建议：当前比例健康，可再邀请 2 位女性候选用户。</p></article><article class="panel export-card"><div class="panel-head"><div><span>SMART EXPORT</span><h3>名单导出</h3></div><em>已自动去重</em></div><p>导出前自动补齐序号、分离男女名单，并保留审核状态与工作人员备注。</p><div><button data-action="export-men">⇩ 导出男生名单</button><button data-action="export-women">⇩ 导出女生名单</button></div><button class="ai-button" data-action="export-all"><i>AI</i> 生成完整活动资料包</button></article></div>
+        <article class="panel roster-table"><div class="panel-head"><div><span>26 GUESTS</span><h3>报名嘉宾</h3></div><div class="filters"><button class="active">全部</button><button>男生</button><button>女生</button><button>待审核</button></div></div><table><thead><tr><th>序号</th><th>嘉宾</th><th>年龄</th><th>职业 / 城市</th><th>审核状态</th><th>工作人员备注</th></tr></thead><tbody><tr><td>01</td><td><b>林同学</b></td><td>29</td><td>产品经理 · 长沙</td><td><span class="tag ok">已通过</span></td><td>首次参加，偏慢热</td></tr><tr><td>02</td><td><b>Yunyun</b></td><td>31</td><td>教师 · 岳阳</td><td><span class="tag warn">待补收入凭证</span></td><td>已电话确认</td></tr><tr><td>03</td><td><b>周同学</b></td><td>31</td><td>建筑设计 · 岳阳</td><td><span class="tag ok">已通过</span></td><td>可自驾</td></tr></tbody></table></article>
+      </section>
+
+      <section class="view" data-page="matching">
+        <div class="page-intro"><div><span>AI MATCH CENTER</span><h2>AI 配对中心</h2><p>规则先筛选，模型再排序与解释，工作人员最终确认后才向用户揭晓。</p></div><button class="primary" data-action="history">查看历史批次</button></div>
+        <div class="matching-layout"><article class="panel match-config"><div class="panel-head"><div><span>TONIGHT · 20:00</span><h3>“AI 配对你的心动对象”</h3></div><em>28 人待配对</em></div><h4>第一步 · 硬性规则</h4><div class="rules"><label><input type="checkbox" checked> 年龄范围必须符合双方期待</label><label><input type="checkbox" checked> 城市距离不超过 100km</label><label><input type="checkbox" checked> 双方资料审核通过</label><label><input type="checkbox" checked> 已互相拉黑或拒绝的不再推荐</label></div><h4>第二步 · 匹配排序权重</h4><div class="weights"><label>关系期待 <b>35%</b><input type="range" value="35"></label><label>兴趣同频 <b>25%</b><input type="range" value="25"></label><label>生活方式 <b>25%</b><input type="range" value="25"></label><label>教育与职业 <b>15%</b><input type="range" value="15"></label></div><div class="privacy-line">🔒 模型只读取脱敏后的匹配特征，不读取手机号和原始凭证</div><button class="ai-button large" data-action="run-match"><i>AI</i><span>生成配对建议<small>预计生成 14 组候选配对</small></span></button></article>
+          <article class="panel match-result"><div class="panel-head"><div><span>MATCH PREVIEW</span><h3>候选配对预览</h3></div><em id="matchStatus">上次运行 19:12</em></div><div id="matchResults"><article class="pair"><div><i>林</i><b>林同学<small>29 · 产品经理</small></b></div><span><b>92%</b><small>AI 匹配度</small></span><div><i>Y</i><b>Yunyun<small>31 · 教师</small></b></div><p>两人都偏好稳定关系，周末户外活动重合，沟通节奏与城市距离匹配。</p><button data-action="pair-detail">查看依据</button></article><article class="pair"><div><i>周</i><b>周同学<small>31 · 建筑设计</small></b></div><span><b>88%</b><small>AI 匹配度</small></span><div><i>陈</i><b>陈同学<small>28 · 高校教师</small></b></div><p>旅行、看展偏好重合，双方都重视独立空间，作息冲突较低。</p><button data-action="pair-detail">查看依据</button></article></div><div class="publish-bar"><p><b>发布前须人工确认</b><small>可调整候选人或删除不合适的推荐</small></p><button class="primary" data-action="publish-match">确认并定时发布</button></div></article></div>
+      </section>
+    </main>
+  </div>
+  <div class="toast" role="status"></div>
+  <script src="staff-v1.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>长沙解忧社交 · 可操作预览</title>
+  <link rel="stylesheet" href="app-v3.css">
+</head>
+<body>
+  <main class="stage">
+    <aside class="guide">
+      <div class="guide-logo"><img src="assets/jieyou-logo.png" alt="长沙解忧社交"></div>
+      <span>INTERACTIVE PROTOTYPE · V3</span>
+      <h1>相亲小程序<br>可操作预览</h1>
+      <p>首次登录 → 完善资料 → 解锁心动站<br>AI 配对活动 → 测试支付 → 我的通知</p>
+      <div class="guide-steps"><b>1</b> 输入年龄并进入解忧<i></i><b>2</b> 点击心动站触发资料门槛<i></i><b>3</b> 模拟审核后体验全部流程</div>
+      <a class="staff-link" href="staff-v1.html">切换到工作人员端原型 <b>→</b></a>
+    </aside>
+
+    <section class="phone" aria-label="解忧小程序预览">
+      <div class="statusbar"><b>9:41</b><span>● ◒ ▰</span></div>
+      <div class="viewport">
+        <section class="screen active onboarding" data-screen="onboarding">
+          <div class="deco deco-one"></div><div class="deco deco-two"></div>
+          <div class="onboard-logo"><img src="assets/jieyou-logo.png" alt="长沙解忧社交"></div>
+          <div class="eyebrow">FIRST MEET · 第一步</div>
+          <h2>先告诉我们<br>你的年龄</h2>
+          <p>只用于推荐适龄嘉宾和活动，你可以稍后在资料中修改。</p>
+          <div class="age-card card">
+            <small>我的年龄</small><strong><span id="ageValue">28</span><i>岁</i></strong>
+            <input id="ageRange" type="range" min="18" max="60" value="28">
+            <div><span>18</span><span>60</span></div>
+          </div>
+          <div class="privacy-tip">🔒 年龄不会在未经你同意时公开</div>
+          <button class="primary full" data-go="home">进入解忧</button>
+          <small class="agreement">继续即代表同意《用户协议》和《隐私政策》</small>
+        </section>
+
+        <section class="screen home" data-screen="home">
+          <header class="home-header"><div class="brand-mini"><img src="assets/jieyou-logo.png"><span><small>下午好，Yunyun</small><b>今天也值得被喜欢</b></span></div><button data-action="notices">♡<i>2</i></button></header>
+          <article class="hero card"><span>认真认识 · 自然发生</span><h2>见面，才是故事<br><em>真正的开始</em></h2><p>有审核、有边界、有温度的青年社交空间。</p><button class="primary" data-go="activities">看看活动</button></article>
+          <div class="section-head"><div><h3>探索解忧</h3><p>今天想从哪里开始？</p></div></div>
+          <div class="home-modules">
+            <button class="module card" data-go="heart"><i>♡</i><b>心动站</b><span>遇见适龄嘉宾</span><em class="lock-state">待解锁</em></button>
+            <button class="module card warm" data-go="activities"><i>✦</i><b>活动</b><span>线上与线下见面</span><em>本周 5 场</em></button>
+          </div>
+          <button class="ai-home-card card" data-action="open-ai-event"><span class="ai-spark">AI</span><div><small>ONLINE · 智能配对活动</small><b>AI 配对你的心动对象</b><p>分析年龄、城市、兴趣与关系期待，为你推荐更合适的人</p></div><em>去体验 ›</em></button>
+          <article class="profile-banner card"><div class="progress-ring">62%</div><div><b>完善资料，遇见更合适的人</b><p>还差学历、收入和房车凭证</p></div><button data-go="profile">去完善 ›</button></article>
+          <div class="section-head"><div><h3>本周值得见面</h3><p>真实活动，轻松认识</p></div><button data-go="activities">全部 ›</button></div>
+          <article class="home-event card" data-event="forest"><img src="assets/forest-kitchen.jpg"><div><small>06.27 · 深湾森林厨房</small><b>“搭伙儿”山林共厨计划</b><span>一起做饭、围炉晚餐</span></div></article>
+          <blockquote>“ 喜欢不是一份简历的胜出，而是两个真实的人恰好同频。”<small>解忧小笺 · 06/30</small></blockquote>
+        </section>
+
+        <section class="screen profile" data-screen="profile">
+          <header class="sub-header"><button data-back>‹</button><div><span>PROFILE</span><h2>完善我的资料</h2></div><em>62%</em></header>
+          <div class="safe-note">🔒 手机号仅平台可见，凭证不会展示给其他嘉宾。</div>
+          <div class="form-card card"><div class="form-title"><b>01</b><span><strong>基本信息</strong><small>测试资料已帮你预填</small></span></div><label>微信昵称 *</label><input value="Yunyun"><label>手机号码 *</label><input value="186****2506"><div class="form-row"><label>性别 *<input value="女"></label><label>出生年月 *<input value="1995.05"></label></div><div class="form-row"><label>身高 *<input value="162 cm"></label><label>体重<input value="105 斤"></label></div><label>职业 / 现居区域 *</label><input value="教师 · 岳阳市"></div>
+          <div class="form-card card"><div class="form-title warm"><b>02</b><span><strong>学历与收入验证</strong><small>上传关键页即可</small></span></div><label>最高学历 *</label><input value="硕士"><div class="verify-card"><div><b>学历凭证</b><span>毕业证 / 学位证 / 学信网截图</span><small>可遮挡证书编号和身份证号</small></div><button data-action="mock-upload">＋ 模拟上传</button></div><label>年薪 *</label><input value="12 万元"><div class="verify-card"><div><b>收入凭证</b><span>个税记录 / 工资流水 / 收入证明</span><small>请遮挡银行卡号和无关交易</small></div><button data-action="mock-upload">＋ 模拟上传</button></div></div>
+          <div class="form-card card"><div class="form-title blue"><b>03</b><span><strong>房车情况</strong><small>未拥有也可以如实填写</small></span></div><label>车辆情况</label><input value="拥有 1 辆"><div class="verify-row"><span><b>车辆凭证</b><small>行驶证关键页，车牌可遮挡</small></span><button data-action="mock-upload">＋ 上传</button></div><label>房产情况</label><input value="长沙全款房"><div class="verify-row"><span><b>房产凭证</b><small>房产证 / 购房合同关键页</small></span><button data-action="mock-upload">＋ 上传</button></div></div>
+          <label class="consent"><input id="profileConsent" type="checkbox" checked> 同意将脱敏后的个人资料展示在心动站</label>
+          <button class="primary full" data-action="submit-profile">提交人工审核（模拟）</button>
+        </section>
+
+        <section class="screen heart" data-screen="heart">
+          <header class="page-header"><div><span>HEART STATION</span><h2>心动站</h2></div><button data-action="filter">筛选⌄</button></header>
+          <div class="quota-bar"><span>本月免费加微信</span><b><i id="quotaValue">3</i> / 3 次</b></div>
+          <div class="swipe-area">
+            <div class="back-profile"></div>
+            <article class="person-card" id="personCard">
+              <div class="person-photo" id="personPhoto"><span>嘉宾照片</span><small>照片位置已预留</small><em id="photoCount">1 / 3</em><b>✓ 真人资料已核验</b></div>
+              <div class="person-info"><div class="person-name"><h3 id="personName">林同学 <small>29</small></h3><b id="matchRate">92% 匹配</b></div><p id="personMeta">176cm · 硕士 · 产品经理 · 长沙</p><div class="person-tags" id="personTags"><span>徒步</span><span>摄影</span><span>会做饭</span><span>有房</span></div><blockquote id="personBio">“希望遇见一个愿意沟通，也保有自己生活的人。”</blockquote></div>
+            </article>
+          </div>
+          <div class="swipe-actions"><button class="dislike" data-action="dislike">×</button><button class="wechat" data-action="request-wechat">直接申请加微信</button><button class="like" data-action="like">♡</button></div>
+          <p class="swipe-hint">点击 × 或 ♡ 后自动切换下一位嘉宾</p>
+        </section>
+
+        <section class="screen activities" data-screen="activities">
+          <header class="page-header"><div><span>MEET & CONNECT</span><h2>活动</h2><p>线上心动，也在线下真实见面</p></div></header>
+          <div class="activity-tabs"><button class="active" data-activity-tab="offline">线下活动</button><button data-activity-tab="online">线上活动</button></div>
+          <div class="activity-pane active" data-pane="offline">
+            <article class="featured-event" data-event="forest"><img src="assets/forest-kitchen.jpg"><div></div><span>本周六 · 小规模活动</span><section><h3>“搭伙儿”森林厨房</h3><p>一起做饭、围炉晚餐，在山林里认识新朋友</p><b>¥110 / 人</b><button data-signup="forest">立即报名</button></section></article>
+            <div class="section-head"><div><h3>更多线下活动</h3><p>资料审核后即可参加</p></div></div>
+            <article class="event-row card" data-event="movie"><img src="assets/light-match.jpg"><div><small>06.28 · 星期日</small><h3>百人光影脱单计划</h3><p>阳光100影城 · 18:15</p><b>¥89 / 人</b><button data-signup="movie">立即报名</button></div></article>
+            <article class="event-row card" data-event="dopamine"><img src="assets/dopamine-party.jpg"><div><small>06.14 · 星期日</small><h3>多巴胺户外脱单派对</h3><p>观山印附近小院 · 19:30</p><b>¥110 / 人</b><button data-signup="dopamine">立即报名</button></div></article>
+            <article class="event-row card" data-event="rooftop"><img src="assets/rooftop-june11.jpg"><div><small>06.11 · 星期四</small><h3>天台夏日晚风音乐会</h3><p>深湾小院天台 · 20:00</p><b>女 ¥56 / 男 ¥76</b><button data-signup="rooftop">立即报名</button></div></article>
+          </div>
+          <div class="activity-pane" data-pane="online">
+            <article class="ai-match-event card">
+              <div class="ai-orbit"><i>AI</i><span>♡</span></div>
+              <section><span>ONLINE · 每晚 20:00 揭晓</span><h3>AI 配对你的心动对象</h3><p>AI 先理解你的资料与关系期待，再结合硬性条件、兴趣同频和生活方式，从真实审核嘉宾中推荐 1 位候选人。</p></section>
+              <div class="ai-factors"><span>年龄与城市</span><span>兴趣同频</span><span>关系期待</span><span>生活方式</span></div>
+              <div class="ai-explain"><b>为什么推荐 TA？</b><p>揭晓时会给出可理解的匹配理由；AI 只做辅助推荐，最终选择权始终属于你。</p></div>
+              <div class="ai-safety">🔒 手机号、证件与原始凭证不会发送给 AI，也不会展示给其他用户。</div>
+              <button class="primary full" data-pay="blindbox">¥1 开始 AI 配对</button>
+            </article>
+          </div>
+        </section>
+
+        <section class="screen detail" data-screen="detail">
+          <header class="sub-header floating"><button data-back>‹</button><div><span>ACTIVITY</span><h2>活动详情</h2></div></header>
+          <img class="detail-poster" id="detailPoster" src="assets/forest-kitchen.jpg">
+          <div class="detail-body"><span id="detailDate">2026.06.27 · 星期六</span><h2 id="detailTitle">“搭伙儿”森林厨房</h2><p id="detailIntro">一起做饭、围炉晚餐，去山林里认识一群有趣又契合的朋友。</p><div class="detail-info card"><p>◷ <b id="detailTime">16:00－22:30</b></p><p>⌖ <b id="detailLocation">深湾镇小院森林厨房</b></p><p>☺ <b>完善资料并通过审核后锁定名额</b></p></div><h3>活动亮点</h3><ul class="detail-highlights card" id="detailHighlights"><li>标签卡破冰，先轻松认识彼此</li><li>分组搭伙做饭，完成今日份晚餐</li><li>围炉聊天、音乐与心动配对</li></ul><h3>活动流程</h3><div class="timeline" id="detailSchedule"><p><b>16:00</b> 自我介绍、标签破冰、分组做饭</p><p><b>20:00</b> 围炉晚餐与心动配对</p><p><b>22:00</b> 音乐、小酌和自由交流</p></div><div class="detail-copy card"><section><b>适合谁参加</b><p id="detailAudience">想在自然、松弛的环境里认识新朋友，并愿意主动参与分组互动的单身青年。</p></section><section><b>费用包含</b><p id="detailIncludes">活动组织、破冰道具、晚餐食材、饮品与场地费用。</p></section><section><b>报名须知</b><p id="detailNotice">提交报名后需完善个人资料；平台审核通过后，工作人员将为你确认最终名额。</p></section></div><h3>活动海报</h3><img class="poster-full" id="detailPosterFull" src="assets/forest-kitchen.jpg"><h3>往期活动实拍</h3><p class="muted">每场活动固定展示 3 张现场照片</p><div class="past-photos"><img src="assets/rooftop-june11.jpg"><img src="assets/rooftop-june05.jpg"><span>实拍 03<br>待补充</span></div><button class="primary full" id="detailPayButton" data-pay="forest">立即报名 · ¥110</button></div>
+        </section>
+
+        <section class="screen payment" data-screen="payment">
+          <header class="sub-header"><button data-back>‹</button><div><span>TEST PAYMENT</span><h2>确认报名</h2></div></header>
+          <div class="pay-card card"><div class="pay-icon">✓</div><span>本页面仅用于测试流程</span><h3 id="payTitle">“搭伙儿”森林厨房</h3><p id="payMeta">2026.06.27 · 深湾镇</p><div class="pay-price"><small>应付金额</small><b>¥<i id="payAmount">110</i></b></div></div>
+          <div class="pay-method card"><h3>支付方式</h3><div><span class="wechat-icon">微</span><b>微信支付（测试）</b><em>✓</em></div><p>不会调用真实支付，也不会产生任何扣款。</p></div>
+          <button class="primary full" data-action="mock-pay">确认测试支付</button>
+          <button class="text-button" data-back>暂不报名</button>
+        </section>
+
+        <section class="screen mine" data-screen="mine">
+          <article class="user-card card"><div>Y</div><span><h2>Yunyun</h2><p id="profileStatus">资料完善度 62% · 待审核</p></span><button data-go="profile">编辑 ›</button></article>
+          <article class="benefit card"><div><small>本月免费权益</small><h3><b id="mineQuota">3</b> 次加微信机会</h3><p>每月 1 日自动恢复</p></div><i id="quotaRing">3/3</i></article>
+          <div class="section-head"><div><h3>心动通知</h3><p>谁喜欢了我</p></div><button data-action="all-notices">全部 ›</button></div>
+          <article class="notice card"><b>?</b><div><h3>有人喜欢了你</h3><p>完善并公开资料后，可以查看对方</p><small>今天 14:28</small></div><button data-go="heart">去看看</button></article>
+          <article class="notice card"><b class="sage">♡</b><div><h3>你们互相喜欢</h3><p>可使用免费机会申请微信</p><small>昨天 21:05</small></div><button data-go="heart">申请微信</button></article>
+          <div class="section-head"><div><h3>我的服务</h3><p>资料、活动与安全</p></div></div>
+          <div class="mine-menu card"><button data-go="profile">◇ <span><b>我的资料</b><small>补充资料与验证凭证</small></span>›</button><button data-action="my-likes">♡ <span><b>我喜欢的</b><small>查看右滑过的嘉宾</small></span>›</button><button data-go="activities">✦ <span><b>我的活动</b><small>查看报名与活动记录</small></span>›</button><button data-action="privacy">锁 <span><b>隐私与安全</b><small>展示授权、凭证与黑名单</small></span>›</button></div>
+        </section>
+      </div>
+
+      <nav class="tabbar hidden"><button data-tab="heart"><i>♡</i><span>心动站</span></button><button data-tab="activities"><i>✦</i><span>活动</span></button><button data-tab="mine"><i>○</i><span>我的</span><b>2</b></button></nav>
+
+      <div class="modal" id="unlockModal" aria-hidden="true"><div class="modal-mask"></div><article><button class="modal-close" data-action="close-modal">×</button><div class="modal-art">♡</div><h3>完善资料后解锁心动站</h3><p>公开脱敏后的资料，才能公平、安心地认识其他嘉宾。</p><button class="primary full" data-action="complete-now">立即完善</button></article></div>
+      <div class="modal" id="activityUnlockModal" aria-hidden="true"><div class="modal-mask"></div><article><button class="modal-close" data-action="close-modal">×</button><div class="modal-art warm">✦</div><h3>完善资料后解锁活动报名</h3><p>为了保障活动参与者真实可靠，请先补全个人资料及学历、收入、房车凭证，审核通过后即可确认名额。</p><button class="primary full" data-action="complete-activity-profile">去完善资料</button></article></div>
+      <div class="modal" id="wechatModal" aria-hidden="true"><div class="modal-mask"></div><article><button class="modal-close" data-action="close-modal">×</button><div class="modal-art sage">微</div><h3>申请对方微信</h3><p id="wechatCopy">本月还有 3 次免费机会。申请后将由平台通知对方确认。</p><button class="primary full" data-action="confirm-wechat">确认申请</button></article></div>
+      <div class="toast" role="status"></div>
+    </section>
+  </main>
+  <script src="app-v3.js"></script>
+</body>
+</html>
+
